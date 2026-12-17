@@ -1,37 +1,330 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ayomola Toluwanimi Henry | Data Science & Analytics - FUOYE</title>
-<meta name="description" content="Ayomola Toluwanimi Henry is a Data Science & Analytics undergraduate at FUOYE, Ekiti, Nigeria. Python developer and creator of Python calculator .py">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Ayomola Toluwanimi Henry",
-  "alternateName": ["Toluwanimi Ayomola", "Toluwanimi Henry"],
-  "url": "https://toluwanimiayomola.github.io",
-  "sameAs": ["https://github.com/Toluwanimiayomola"],
-  "jobTitle": "Data Science & Analytics Student, Python Developer",
-  "affiliation": {"@type": "CollegeOrUniversity","name": "Federal University Oye Ekiti (FUOYE)"},
-  "homeLocation": {"@type": "Place","name": "Ekiti, Nigeria"},
-  "description": "Ayomola Toluwanimi Henry is a Data Science & Analytics undergraduate at FUOYE, Ekiti, Nigeria. Python developer, creator of Python calculator .py by Toluwanimi Ayomola from Ekiti, Nigeria."
+<title>Ayomola Toluwanimi Henry | Portfolio</title>
+<meta name="description" content="Portfolio of Ayomola Toluwanimi Henry, Data Science and Analytics student and Python developer.">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
 }
-</script>
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1120;
+    color: #e5e7eb;
+    line-height: 1.7;
+}
+
+.container {
+    width: 90%;
+    max-width: 1050px;
+    margin: auto;
+}
+
+nav {
+    padding: 22px 0;
+    border-bottom: 1px solid #263247;
+}
+
+nav .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    color: #60a5fa;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+nav a {
+    color: #e5e7eb;
+    text-decoration: none;
+    margin-left: 15px;
+    font-size: 14px;
+}
+
+.hero {
+    padding: 100px 0 80px;
+}
+
+.hero small {
+    color: #60a5fa;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 7vw, 58px);
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    color: #60a5fa;
+}
+
+.hero p {
+    color: #aab6c8;
+    max-width: 650px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 12px 23px;
+    border-radius: 7px;
+    text-decoration: none;
+    margin: 5px 8px 5px 0;
+}
+
+.btn.secondary {
+    background: transparent;
+    border: 1px solid #60a5fa;
+}
+
+section {
+    padding: 55px 0;
+}
+
+.section-title {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.section-title span {
+    color: #60a5fa;
+}
+
+.about, .project, .skill {
+    background: #151f32;
+    border: 1px solid #263247;
+    padding: 24px;
+    border-radius: 12px;
+}
+
+.about p {
+    color: #b6c2d2;
+}
+
+.skills, .projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.skill h3, .project h3 {
+    color: #60a5fa;
+    margin-bottom: 10px;
+}
+
+.skill p, .project p {
+    color: #aab6c8;
+}
+
+.project a {
+    display: inline-block;
+    color: #60a5fa;
+    margin-top: 15px;
+    text-decoration: none;
+}
+
+.project {
+    transition: 0.3s;
+}
+
+.project:hover {
+    transform: translateY(-5px);
+    border-color: #60a5fa;
+}
+
+.contact {
+    text-align: center;
+    background: #151f32;
+    border-radius: 12px;
+    padding: 35px 20px;
+}
+
+.contact p {
+    color: #b6c2d2;
+    margin-bottom: 15px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #8190a5;
+    border-top: 1px solid #263247;
+    margin-top: 50px;
+}
+
+@media(max-width: 600px) {
+    nav .container {
+        flex-direction: column;
+    }
+
+    nav a {
+        margin: 0 6px;
+    }
+
+    .hero {
+        padding: 65px 0;
+    }
+}
+</style>
 </head>
+
 <body>
-<h1>Ayomola Toluwanimi Henry</h1>
-<p>Data Science & Analytics @ FUOYE | Python Developer | Ekiti, Nigeria</p>
 
-<h2>About Me</h2>
-<p>Ayomola Toluwanimi Henry is a Data Science & Analytics undergraduate at Federal University Oye Ekiti (FUOYE), Ekiti, Nigeria.</p>
-<p>I am a Python developer and digital creator focused on Data Science, Analytics, and Automation. Creator of Python calculator .py by Toluwanimi Ayomola from Ekiti, Nigeria.</p>
+<nav>
+<div class="container">
+    <div class="logo">Toluwanimi.</div>
+    <div>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</div>
+</nav>
 
-<h2>Featured Project</h2>
-<p>🧮 Python Calculator .py - View on GitHub: github.com/Toluwanimiayomola/Calculator.py</p>
+<header class="hero container">
+    <small>WELCOME TO MY PORTFOLIO</small>
 
-<h2>Connect</h2>
-<p>Portfolio: toluwanimiayomola.github.io | GitHub: github.com/Toluwanimiayomola</p>
+    <h1>Hi, I'm <span>Ayomola Toluwanimi Henry</span></h1>
+
+    <p>
+        Data Science & Analytics student at Federal University
+        Oye-Ekiti (FUOYE), Python developer and digital creator
+        from Ekiti, Nigeria.
+    </p>
+
+    <a class="btn" href="#projects">Explore My Projects</a>
+    <a class="btn secondary"
+       href="https://github.com/ToluwanimiAyomola">
+       Visit My GitHub
+    </a>
+</header>
+
+<main class="container">
+
+<section id="about">
+    <h2 class="section-title">About <span>Me</span></h2>
+
+    <div class="about">
+        <p>
+            My name is Ayomola Toluwanimi Henry. I am a Data
+            Science & Analytics undergraduate at Federal
+            University Oye-Ekiti (FUOYE), Ekiti, Nigeria.
+        </p>
+        <br>
+        <p>
+            I am a Python developer and digital creator
+            interested in Data Science, Analytics and
+            Automation. I enjoy learning new technologies
+            and building practical projects that improve
+            my programming and analytical skills.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">My <span>Skills</span></h2>
+
+    <div class="skills">
+        <div class="skill">
+            <h3>Python</h3>
+            <p>Programming and beginner projects.</p>
+        </div>
+
+        <div class="skill">
+            <h3>R Programming</h3>
+            <p>Programming and data-related coursework.</p>
+        </div>
+
+        <div class="skill">
+            <h3>Data Analysis</h3>
+            <p>Working with datasets and presenting information.</p>
+        </div>
+
+        <div class="skill">
+            <h3>Digital Creativity</h3>
+            <p>Creative digital projects and technology.</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">Featured <span>Projects</span></h2>
+
+    <div class="projects">
+
+        <div class="project">
+            <h3>🧮 Python Calculator</h3>
+            <p>A calculator project developed using Python.</p>
+            <a href="https://github.com/ToluwanimiAyomola/Toluwani-Ayomola-">
+                View on GitHub →
+            </a>
+        </div>
+
+        <div class="project">
+            <h3>📊 Nigeria Fuel Prices</h3>
+            <p>A project involving a Nigeria fuel prices dataset.</p>
+            <a href="https://github.com/ToluwanimiAyomola/Toluwani-Ayomola-">
+                View on GitHub →
+            </a>
+        </div>
+
+        <div class="project">
+            <h3>📚 DTS 211 R Programming</h3>
+            <p>My R programming coursework and practical work.</p>
+            <a href="https://github.com/ToluwanimiAyomola/Toluwani-Ayomola-">
+                View on GitHub →
+            </a>
+        </div>
+
+        <div class="project">
+            <h3>🎓 Student Performance</h3>
+            <p>A project involving student performance data.</p>
+            <a href="https://github.com/ToluwanimiAyomola/Toluwani-Ayomola-">
+                View on GitHub →
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <div class="contact">
+        <h2 class="section-title">Let's <span>Connect</span></h2>
+        <p>
+            Interested in technology, programming,
+            Data Science and collaboration?
+        </p>
+
+        <a class="btn"
+           href="https://github.com/ToluwanimiAyomola">
+           GitHub Profile
+        </a>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 Ayomola Toluwanimi Henry. Built with passion.</p>
+</footer>
+
 </body>
-</html>
+  </html>
+  

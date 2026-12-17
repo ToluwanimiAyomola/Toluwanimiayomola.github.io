@@ -2,454 +2,383 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Ayomola Toluwanimi Henry | Portfolio</title>
+    <title>Ayomola Toluwanimi Henry | Portfolio</title>
 
-<meta name="description" content="Ayomola Toluwanimi Henry - Data Science and Analytics student, Python developer and digital creator from Nigeria.">
+    <meta name="description" content="Ayomola Toluwanimi Henry - Data Science and Analytics student, Python developer and digital creator from Nigeria.">
 
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
-}
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
 
-body {
-    font-family: Arial, sans-serif;
-    background: #0b1120;
-    color: #e5e7eb;
-    line-height: 1.7;
-}
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1120;
+            color: #f1f5f9;
+            line-height: 1.7;
+        }
 
-.container {
-    width: 90%;
-    max-width: 1100px;
-    margin: auto;
-}
+        header {
+            background: #0b1120;
+            padding: 22px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #263449;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
 
-/* NAVIGATION */
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #60a5fa;
+        }
 
-nav {
-    padding: 22px 0;
-    border-bottom: 1px solid #263247;
-}
+        nav {
+            display: flex;
+            gap: 22px;
+        }
 
-nav .container {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 15px;
-}
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
 
-.logo {
-    color: #60a5fa;
-    font-size: 23px;
-    font-weight: bold;
-}
+        nav a:hover {
+            color: #60a5fa;
+        }
 
-nav a {
-    color: #e5e7eb;
-    text-decoration: none;
-    margin-left: 16px;
-}
+        section {
+            padding: 75px 8%;
+        }
 
-/* HERO */
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+        }
 
-.hero {
-    padding: 90px 0;
-}
+        .hero-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 35px;
+            width: 100%;
+        }
 
-.hero-content {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 40px;
-}
+        .hero-text {
+            flex: 1;
+        }
 
-.hero-text {
-    flex: 1;
-}
+        .profile-photo {
+            width: 230px;
+            height: 230px;
+            object-fit: cover;
+            object-position: center 25%;
+            border-radius: 50%;
+            border: 5px solid #60a5fa;
+            box-shadow: 0 0 25px rgba(96,165,250,0.3);
+            flex-shrink: 0;
+        }
 
-.hero small {
-    color: #60a5fa;
-    font-weight: bold;
-}
+        .hero small {
+            color: #60a5fa;
+            font-size: 17px;
+            font-weight: bold;
+        }
 
-.hero h1 {
-    font-size: clamp(36px, 7vw, 58px);
-    line-height: 1.2;
-    margin: 18px 0;
-}
+        h1 {
+            font-size: clamp(36px, 6vw, 58px);
+            line-height: 1.2;
+            margin: 15px 0;
+        }
 
-.hero h1 span {
-    color: #60a5fa;
-}
+        .highlight {
+            color: #60a5fa;
+        }
 
-.hero p {
-    color: #aab6c8;
-    max-width: 650px;
-    margin-bottom: 25px;
-}
+        .hero p {
+            color: #aebbd0;
+            font-size: 19px;
+            margin-bottom: 25px;
+        }
 
-.profile-photo {
-    width: 240px;
-    height: 240px;
-    object-fit: cover;
-    object-position: center 25%;
-    border-radius: 50%;
-    border: 5px solid #60a5fa;
-    box-shadow: 0 0 30px rgba(96,165,250,0.3);
-    flex-shrink: 0;
-}
+        .btn {
+            display: inline-block;
+            padding: 13px 25px;
+            margin: 8px 8px 8px 0;
+            background: #2563eb;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+        }
 
-/* BUTTONS */
+        .btn-outline {
+            background: transparent;
+            border: 2px solid #60a5fa;
+        }
 
-.btn {
-    display: inline-block;
-    background: #2563eb;
-    color: white;
-    padding: 12px 22px;
-    border-radius: 7px;
-    text-decoration: none;
-    margin: 5px 8px 5px 0;
-}
+        h2 {
+            font-size: 34px;
+            color: #60a5fa;
+            margin-bottom: 25px;
+        }
 
-.btn.secondary {
-    background: transparent;
-    border: 1px solid #60a5fa;
-}
+        .section-text {
+            color: #cbd5e1;
+            font-size: 17px;
+            max-width: 850px;
+        }
 
-/* SECTIONS */
+        .skills-grid,
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
 
-section {
-    padding: 55px 0;
-}
+        .card {
+            background: #151f32;
+            border: 1px solid #263449;
+            padding: 25px;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
 
-.section-title {
-    font-size: 30px;
-    margin-bottom: 25px;
-}
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #60a5fa;
+        }
 
-.section-title span {
-    color: #60a5fa;
-}
+        .card h3 {
+            color: #60a5fa;
+            margin-bottom: 10px;
+        }
 
-.about,
-.skill,
-.project {
-    background: #151f32;
-    border: 1px solid #263247;
-    padding: 24px;
-    border-radius: 12px;
-}
+        .card p {
+            color: #cbd5e1;
+        }
 
-.about p,
-.skill p,
-.project p {
-    color: #aab6c8;
-}
+        .card a {
+            color: #60a5fa;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 12px;
+        }
 
-/* SKILLS */
+        #contact {
+            text-align: center;
+        }
 
-.skills,
-.projects {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 18px;
-}
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #080d18;
+            color: #94a3b8;
+            border-top: 1px solid #263449;
+        }
 
-.skill h3,
-.project h3 {
-    color: #60a5fa;
-    margin-bottom: 10px;
-}
+        @media(max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
 
-/* PROJECTS */
+            nav {
+                gap: 15px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
 
-.project {
-    transition: 0.3s;
-}
+            .hero {
+                min-height: auto;
+            }
 
-.project:hover {
-    transform: translateY(-5px);
-    border-color: #60a5fa;
-}
+            .hero-content {
+                flex-direction: column;
+                align-items: flex-start;
+            }
 
-.project a {
-    display: inline-block;
-    color: #60a5fa;
-    margin-top: 15px;
-    text-decoration: none;
-}
+            .profile-photo {
+                width: 180px;
+                height: 180px;
+                align-self: center;
+            }
 
-/* CONTACT */
-
-.contact {
-    text-align: center;
-    background: #151f32;
-    border-radius: 12px;
-    padding: 40px 20px;
-}
-
-.contact p {
-    color: #aab6c8;
-    margin-bottom: 20px;
-}
-
-/* FOOTER */
-
-footer {
-    text-align: center;
-    padding: 25px;
-    color: #8190a5;
-    border-top: 1px solid #263247;
-    margin-top: 50px;
-}
-
-/* MOBILE RESPONSIVENESS */
-
-@media(max-width: 650px) {
-
-    nav .container {
-        flex-direction: column;
-    }
-
-    nav a {
-        margin: 0 6px;
-        font-size: 13px;
-    }
-
-    .hero {
-        padding: 60px 0;
-    }
-
-    .hero-content {
-        flex-direction: column-reverse;
-        align-items: flex-start;
-    }
-
-    .profile-photo {
-        width: 180px;
-        height: 180px;
-    }
-
-}
-</style>
+            section {
+                padding: 55px 6%;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-<!-- NAVIGATION -->
-
-<nav>
-<div class="container">
-
+<header>
     <div class="logo">Toluwanimi.</div>
 
-    <div>
+    <nav>
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
-    </div>
-
-</div>
-</nav>
-
-<!-- INTRODUCTION -->
-
-<header class="hero container">
-
-<div class="hero-content">
-
-    <div class="hero-text">
-
-        <small>WELCOME TO MY PORTFOLIO</small>
-
-        <h1>
-            Hi, I'm
-            <span>Ayomola Toluwanimi Henry</span>
-        </h1>
-
-        <p>
-            Data Science & Analytics student at Federal
-            University Oye-Ekiti (FUOYE), Python developer
-            and digital creator from Ekiti, Nigeria.
-        </p>
-
-        <a class="btn" href="#projects">
-            Explore My Projects
-        </a>
-
-        <a class="btn secondary"
-           href="https://github.com/ToluwanimiAyomola">
-            Visit My GitHub
-        </a>
-
-    </div>
-
-    <img
-        src="1000941557.jpg"
-        alt="Ayomola Toluwanimi Henry"
-        class="profile-photo">
-
-</div>
+    </nav>
 </header>
 
-<main class="container">
+<section class="hero">
+    <div class="hero-content">
 
-<!-- ABOUT ME -->
+        <div class="hero-text">
+            <small>WELCOME TO MY PORTFOLIO</small>
+
+            <h1>
+                Hi, I'm <span class="highlight">Ayomola
+                Toluwanimi Henry</span>
+            </h1>
+
+            <p>
+                Data Science & Analytics student at
+                Federal University Oye-Ekiti (FUOYE),
+                Python developer and digital creator
+                from Ekiti, Nigeria.
+            </p>
+
+            <a href="#projects" class="btn">
+                Explore My Projects
+            </a>
+
+            <a href="https://github.com/ToluwanimiAyomola"
+               class="btn btn-outline">
+                Visit My GitHub
+            </a>
+        </div>
+
+        <img src="Profile.jpg"
+             alt="Ayomola Toluwanimi Henry"
+             class="profile-photo">
+
+    </div>
+</section>
 
 <section id="about">
+    <h2>About Me</h2>
 
-    <h2 class="section-title">
-        About <span>Me</span>
-    </h2>
+    <p class="section-text">
+        My name is Ayomola Toluwanimi Henry.
+        I am a Data Science and Analytics undergraduate
+        at Federal University Oye-Ekiti (FUOYE),
+        Nigeria.
 
-    <div class="about">
+        I am passionate about technology, programming,
+        data analysis, automation and digital creativity.
 
-        <p>
-            My name is Ayomola Toluwanimi Henry.
-            I am a Data Science & Analytics undergraduate
-            at Federal University Oye-Ekiti (FUOYE),
-            Ekiti, Nigeria.
-        </p>
-
-        <br>
-
-        <p>
-            I am a Python developer and digital creator
-            interested in Data Science, Analytics and
-            Automation. I enjoy learning new technologies
-            and building practical projects.
-        </p>
-
-    </div>
+        My goal is to develop practical technology
+        solutions and become a professional data
+        scientist.
+    </p>
 </section>
-
-<!-- SKILLS -->
 
 <section id="skills">
+    <h2>My Skills</h2>
 
-    <h2 class="section-title">
-        My <span>Skills</span>
-    </h2>
+    <div class="skills-grid">
 
-    <div class="skills">
-
-        <div class="skill">
-            <h3>Python</h3>
-            <p>Programming and practical Python projects.</p>
+        <div class="card">
+            <h3>Python Programming</h3>
+            <p>Building beginner-friendly Python applications.</p>
         </div>
 
-        <div class="skill">
+        <div class="card">
             <h3>R Programming</h3>
-            <p>R programming and data-related coursework.</p>
+            <p>Learning statistical computing and data analysis.</p>
         </div>
 
-        <div class="skill">
+        <div class="card">
             <h3>Data Analysis</h3>
-            <p>Working with datasets and presenting information.</p>
+            <p>Working with datasets, calculations and visualizations.</p>
         </div>
 
-        <div class="skill">
+        <div class="card">
+            <h3>HTML & CSS</h3>
+            <p>Creating and designing responsive websites.</p>
+        </div>
+
+        <div class="card">
             <h3>Digital Creativity</h3>
-            <p>Creative digital projects and technology.</p>
+            <p>Exploring creative digital projects and technology.</p>
         </div>
 
     </div>
 </section>
-
-<!-- PROJECTS -->
 
 <section id="projects">
+    <h2>Featured Projects</h2>
 
-    <h2 class="section-title">
-        Featured <span>Projects</span>
-    </h2>
+    <div class="projects-grid">
 
-    <div class="projects">
+        <div class="card">
+            <h3>Python Calculator</h3>
+            <p>A Python calculator application.</p>
+            <a href="https://github.com/ToluwanimiAyomola/Calculator.py">
+                View Project →
+            </a>
+        </div>
 
-        <div class="project">
-            <h3>🧮 Python Calculator</h3>
-            <p>
-                A calculator project developed using Python.
-            </p>
-            <a href="https://github.com/ToluwanimiAyomola/ToluwanimiAyomola.github.io">
+        <div class="card">
+            <h3>Nigeria Fuel Prices</h3>
+            <p>A data project exploring Nigerian fuel prices.</p>
+            <a href="https://github.com/ToluwanimiAyomola">
                 View on GitHub →
             </a>
         </div>
 
-        <div class="project">
-            <h3>📊 Nigeria Fuel Prices</h3>
-            <p>
-                A project involving Nigeria fuel price data.
-            </p>
-            <a href="https://github.com/ToluwanimiAyomola/ToluwanimiAyomola.github.io">
+        <div class="card">
+            <h3>DTS 211 R Programming</h3>
+            <p>My R programming coursework and practical exercises.</p>
+            <a href="https://github.com/ToluwanimiAyomola">
                 View on GitHub →
             </a>
         </div>
 
-        <div class="project">
-            <h3>📚 DTS 211 R Programming</h3>
-            <p>
-                R programming coursework and practical work.
-            </p>
-            <a href="https://github.com/ToluwanimiAyomola/ToluwanimiAyomola.github.io">
-                View on GitHub →
-            </a>
-        </div>
-
-        <div class="project">
-            <h3>🎓 Student Performance</h3>
-            <p>
-                A project involving student performance data.
-            </p>
-            <a href="https://github.com/ToluwanimiAyomola/ToluwanimiAyomola.github.io">
+        <div class="card">
+            <h3>Student Performance</h3>
+            <p>A student performance data analysis project.</p>
+            <a href="https://github.com/ToluwanimiAyomola">
                 View on GitHub →
             </a>
         </div>
 
     </div>
 </section>
-
-<!-- CONTACT -->
 
 <section id="contact">
+    <h2>Let's Connect</h2>
 
-    <div class="contact">
+    <p class="section-text" style="margin: auto;">
+        Interested in technology, data science
+        or collaborating on projects?
+        Connect with me on GitHub.
+    </p>
 
-        <h2 class="section-title">
-            Let's <span>Connect</span>
-        </h2>
-
-        <p>
-            Interested in technology, programming,
-            Data Science and collaboration?
-        </p>
-
-        <a class="btn"
-           href="https://github.com/ToluwanimiAyomola">
-            GitHub Profile
-        </a>
-
-    </div>
+    <a href="https://github.com/ToluwanimiAyomola"
+       class="btn">
+        Connect on GitHub
+    </a>
 </section>
 
-</main>
-
-<!-- FOOTER -->
-
 <footer>
-    <p>
-        © 2026 Ayomola Toluwanimi Henry.
-        Built with passion.
-    </p>
+    <p>© 2026 Ayomola Toluwanimi Henry.</p>
+    <p>Built with passion for technology.</p>
 </footer>
 
 </body>
     </html>
-                                                            
+        

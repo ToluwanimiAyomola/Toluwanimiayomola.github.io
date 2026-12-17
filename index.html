@@ -182,6 +182,36 @@ footer {
     }
 }
 </style>
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.profile-photo {
+    width: 230px;
+    height: 230px;
+    object-fit: cover;
+    object-position: center 25%;
+    border-radius: 50%;
+    border: 5px solid #60a5fa;
+    box-shadow: 0 0 25px rgba(96,165,250,0.3);
+    flex-shrink: 0;
+}
+
+@media(max-width: 600px) {
+    .hero-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .profile-photo {
+        width: 180px;
+        height: 180px;
+    }
+}
+    
 </head>
 
 <body>
